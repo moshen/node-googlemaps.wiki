@@ -24,12 +24,12 @@ gm.config(key, value);
 // v1.0.0 **ONLY** accepts a configuration object at creation time
 var config = {
   'key': '<YOUR-KEY>',
-  'google-client-id':   '<YOUR-CLIENT-ID>', //optional
-  'stagger-time':       1000, //optional
-  'encode-polylines':   false,
+  'google_client_id':   '<YOUR-CLIENT-ID>', //optional
+  'stagger_time':       1000, //optional
+  'encode_polylines':   false,
   'secure':             true, // use https
   'proxy':              'http://127.0.0.1:9999', // optional
-  'google-private-key': '<YOUR-PRIVATE-KEY>' // to use maps for Work
+  'google_private_key': '<YOUR-PRIVATE-KEY>' // to use maps for Work
 };
 var gmAPI = new GoogleMapsAPI(config);
 ```
@@ -47,12 +47,12 @@ gm.reverseGeocode('41.850033,-87.6500523', function(err, data){
 // v1.0.0 **ONLY** accepts an object with multiple keys
 var config = {
   'key': '<YOUR-KEY>',
-  'google-client-id':   '<YOUR-CLIENT-ID>', //optional
-  'stagger-time':       1000, //optional
-  'encode-polylines':   false,
+  'google_client_id':   '<YOUR-CLIENT-ID>', //optional
+  'stagger_time':       1000, //optional
+  'encode_polylines':   false,
   'secure':             true, // use https
   'proxy':              'http://127.0.0.1:9999', // optional
-  'google-private-key': '<YOUR-PRIVATE-KEY>' // to use maps for Work
+  'google_private_key': '<YOUR-PRIVATE-KEY>' // to use maps for Work
 };
 
 var gmAPI = new GoogleMapsAPI(config);
